@@ -303497,3 +303497,15 @@ CCTV15,http://124.228.160.215:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1
 安徽卫视,http://36.136.38.87:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0,0.001
 广西影视,http://36.136.38.87:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0,0.001
 江苏卫视,http://124.228.160.215:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0,0.001
+CCTV1,http://124.228.160.215:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0,0.690
+CCTV2,http://124.228.160.215:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0,0.677
+CCTV10,http://124.228.160.215:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0,0.001
+东方卫视,http://124.228.160.215:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0,0.690
+安徽卫视,http://36.136.38.87:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0,0.001
+广西新闻,http://36.136.38.87:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0,0.001
+东方卫视,http://219.145.59.166:8888/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0,0.001
+浙江卫视,http://219.145.59.166:8888/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0,0.001
+贵州卫视,http://219.145.59.166:8888/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&authid=0,0.001
+海南卫视,http://219.145.59.166:8888/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0,0.001
+安徽卫视,http://124.228.160.215:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0,0.001
+湖南经视,http://124.228.160.215:9901/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0,0.001
