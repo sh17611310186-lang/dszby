@@ -1,4 +1,4 @@
-2026/12/20 08:35更新,#genre#
+2026/12/20 21:09更新,#genre#
 浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 央视频道,#genre#
 CCTV1,http://106.111.244.182:60001/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -23607,6 +23607,8 @@ CCTV8,http://124.228.160.215:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&
 CCTV9,http://124.228.160.215:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV11,http://124.228.160.215:9901/tsfile/live/0011_2.m3u8?key=txiptv&playlive=1&authid=0
 CCTV12,http://124.228.160.215:9901/tsfile/live/0012_2.m3u8?key=txiptv&playlive=1&authid=0
+CCTV3,http://106.115.24.167:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV13,http://106.115.24.167:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
 
 卫视频道,#genre#
 湖北卫视,http://1.195.131.69:9909/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -42976,6 +42978,12 @@ SCTV康巴卫视,http://124.161.172.154:9901/tsfile/live/1010_1.m3u8?key=txiptv&
 云南卫视,http://106.115.24.167:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
 重庆卫视,http://106.115.24.167:9901/tsfile/live/faacts/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 湖北卫视,http://106.115.24.167:9901/tsfile/live/faacts/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+江西卫视,http://106.115.24.167:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+广东卫视,http://106.115.24.167:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+东南卫视,http://106.115.24.167:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+四川卫视,http://106.115.24.167:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+东方卫视,http://106.115.24.12:9901/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
+青海卫视,http://106.115.24.12:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 浙江频道,#genre#
 浙江钱江频道,http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
 浙江经济生活,http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
