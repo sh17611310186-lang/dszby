@@ -304804,3 +304804,11 @@ CCTV15,http://221.13.235.37:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&a
 金鹰卡通,http://221.13.235.37:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0,0.125
 CCTV5,http://219.145.59.166:8888/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0,0.001
 重庆卫视,http://219.145.59.166:8888/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0,0.001
+CCTV12,http://219.145.59.166:8888/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0,0.001
+CCTV12,http://124.228.160.201:9901/tsfile/live/0012_2.m3u8?key=txiptv&playlive=1&authid=0,0.001
+CCTV13,http://36.136.38.87:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0,0.390
+CCTV14,http://219.145.59.166:8888/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0,0.390
+CCTV15,http://124.228.160.201:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0,0.390
+河北卫视,http://36.136.38.87:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0,0.390
+河北卫视,http://219.145.59.166:8888/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0,0.390
+江西卫视,http://219.145.59.166:8888/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0,0.001
